@@ -11,5 +11,5 @@ We ensured the product was secure by adding a proxy in between the client and da
 ## Ease-of-use
 We wanted to make the application accessible and easy to use by anyone. We kept the login/register menus and the main display of results clean and easy to understand.
 
-## Efficient
+## Effiency
 To be useful, the program had to be fast and efficient with logging and in searching for a product. We made sure we used a database that was fast and a server that was quick to respond to requests. (MongoDB and Google Cloud)
