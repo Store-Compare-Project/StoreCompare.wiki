@@ -41,5 +41,13 @@ MongoDB is a free and open-source cross-platform document-oriented database prog
 * Conversion / mapping of application objects to database objects not needed
 * Uses internal memory for storing the (windowed) working set, enabling faster access of dat
 
+## Swing
 
+![javaswing](https://user-images.githubusercontent.com/22448079/39198625-666d7bb8-47df-11e8-85b9-35f4fee90e39.png)
+
+Swing is a GUI widget toolkit for Java. It is part of Oracle's Java Foundation Classes (JFC) – an API for providing a graphical user interface (GUI) for Java programs.
+
+Swing was developed to provide a more sophisticated set of GUI components than the earlier Abstract Window Toolkit (AWT). Swing provides a look and feel that emulates the look and feel of several platforms, and also supports a pluggable look and feel that allows applications to have a look and feel unrelated to the underlying platform. It has more powerful and flexible components than AWT. In addition to familiar components such as buttons, check boxes and labels, Swing provides several advanced components such as tabbed panel, scroll panes, trees, tables, and lists.
+
+Unlike AWT components, Swing components are not implemented by platform-specific code. Instead, they are written entirely in Java and therefore are platform-independent. The term "lightweight" is used to describe such an element.[1
 
