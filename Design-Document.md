@@ -1,4 +1,3 @@
-# Welcome to the Design Document for the StoreCompare project 
 
 ![picture1](https://user-images.githubusercontent.com/22448079/39189206-962f1066-47c9-11e8-9702-c2d966e1390c.png)
 
